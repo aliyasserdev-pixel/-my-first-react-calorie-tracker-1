@@ -1,0 +1,19 @@
+.styledRecordCell {
+  text-align: center;
+  padding: 8px;
+}
+
+.record-date-month {
+  font-size: 12px;
+  color: #666;
+}
+
+.record-date-day {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.record-date-year {
+  font-size: 12px;
+  color: #888;
+}

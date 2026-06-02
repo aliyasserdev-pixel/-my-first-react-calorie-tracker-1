@@ -1,0 +1,12 @@
+.listing-picker-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.listing-picker-input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}

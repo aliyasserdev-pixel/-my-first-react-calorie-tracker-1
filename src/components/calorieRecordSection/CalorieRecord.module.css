@@ -1,0 +1,14 @@
+.record {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.record-calories {
+  font-weight: 600;
+}
+
+.styled-record-cell {
+  min-width: 70px;
+}
